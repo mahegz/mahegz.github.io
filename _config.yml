@@ -10,10 +10,10 @@ locale                   : "en-US"
 title                    : "Mahmoud Hegazy"
 title_separator          : "-"
 name                     : &name "Mahmoud Hegazy"
-description              : &description "PhD-Track IP-Paris"
+description              : &description "Statistical testing and reinforcement learning for language-model agents"
 url                      : https://mahegz.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "mahegz.github.io"
+repository               : "mahegz/mahegz.github.io"
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
@@ -87,7 +87,7 @@ author:
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=EEfRIz8AAAAJ&hl=en"
-  email            :
+  email            : "mahmoud.hegazy@polytechnique.edu"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
@@ -102,7 +102,7 @@ author:
   instagram        :
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
-  linkedin         : https://www.linkedin.com/in/mahmoud-hegazy-211231190/
+  linkedin         : "mahmoud-hegazy-211231190"
   orcid            : #"http://orcid.org/yourorcidurl"
   pinterest        :
   soundcloud       :

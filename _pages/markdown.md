@@ -1,11 +1,5 @@
 ---
-permalink: /
-title: ""
-author_profile: true
-redirect_from: 
-  - /markdown/
-  - /md/
-  - /markdown.html
+published: false
 ---
 
 I am a second-year PhD student. I am very fortunate to be advised by [Aymeric Dieuleveut](http://www.cmap.polytechnique.fr/~aymeric.dieuleveut/) at École polytechnique and [Michael Jordan](http://www.cs.berkeley.edu/~jordan) at Sierra, Inria Paris.

@@ -10,9 +10,32 @@
     {% if author.avatar contains "://" %}
     	<img src="{{ author.avatar }}" alt="{{ author.name }}">
     {% else %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
+      <img src="{{ author.avatar | prepend: '/images/' | relative_url }}" class="author__avatar" alt="{{ author.name }}"{% if author == site.author %} data-alternate-portrait="{{ '/images/profile-geneva.jpg' | relative_url }}"{% endif %}>
     {% endif %}
   </div>
+  {% if author == site.author %}
+    <script>
+      (() => {
+        const portrait = document.querySelector('[data-alternate-portrait]');
+        if (!portrait) return;
+        const key = 'author-portrait';
+        let choice = 'geneva';
+        try {
+          const previous = sessionStorage.getItem(key);
+          const navigation = performance.getEntriesByType('navigation')[0];
+          if (previous && navigation && navigation.type === 'reload') {
+            choice = previous === 'geneva' ? 'original' : 'geneva';
+          } else if (previous) {
+            choice = previous;
+          }
+          sessionStorage.setItem(key, choice);
+        } catch {
+          choice = Math.random() < 0.5 ? 'geneva' : 'original';
+        }
+        if (choice === 'geneva') portrait.src = portrait.dataset.alternatePortrait;
+      })();
+    </script>
+  {% endif %}
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>

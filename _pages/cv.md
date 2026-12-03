@@ -7,63 +7,26 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+[Download my two-page CV (PDF)](/files/Mahmoud_Hegazy_CV.pdf)
 
-Download
-======
-* [Download my CV (PDF)]({{ '/files/Mahmoud_Hegazy_CV.pdf' | relative_url }})
+## Research experience
 
-Education
-======
-* B.S. in [Mathematics and Information Engineering(MIE)](https://www.ie.cuhk.edu.hk/programmes/bsc-in-mieg/), CUHK, 2018-2022 
-  * Graduated from the ELITE stream with First Honours 
-* [PhD-Track](https://www.ip-paris.fr/en/education/phd-track-applications-open-october-5th-january-12th-2024) in Data and AI (Mathematics), IP-Paris
-  * M1 in Data and AI, 2023
-  * M2 Mathématiques, Vision, Apprentissage (MVA)
+**Institute of Foundation Models, MBZUAI** · September–November 2026, continuing as an external collaborator. I developed post-training methods for teams of coding agents. Our approach quadrupled team performance on ProgramBench. I also built infrastructure for asynchronous reinforcement learning across hundreds of nodes on an AMD MI200-series cluster.
 
+**[Isara Laboratories](https://www.isara.io/)** · May–September 2026. I worked on methods for improving cooperation among language-model agents.
 
-Work experience
-======
+**Earlier research** · At CMAP I worked on compression for private federated learning (2023). At CUHK I worked on randomized quantization for channel simulation (2021). At EPFL I studied personalized federated learning (2020).
 
-* Summer 2023-now: Student Researcher, CMAP, Polytechnique
+## Education
 
- Under the supervision of Prof. Aymeric Dieuleveut, I am working on research projects related to federated optimization. In particular, this work tackles methods of leverag new compression schemes to achieve differential privacy, Langevin dynamics, and smoothing. In addition, I am also working on new algorithms extending the gradient-based aggregation schemes used in federated optimization to optimization problems that are no inherentely gradient-based such as EM algorithms. 
+**PhD in Applied Mathematics**, École Polytechnique and Inria Paris, 2024–present. Supervised by Aymeric Dieuleveut and Michael I. Jordan. Google PhD Fellowship, 2026.
 
-* Summer 2021: Research Intern, Information Engineering Dept, CUHK
+**MSc in Mathématiques, Vision, Apprentissage**, École Normale Supérieure Paris-Saclay, 2024.
 
-Working with Prof. Cheuk Ting Li, this project aimed to develop channel synthesis schemes for additive noise channels under finite blocklength. The current focus is analyzing the relationship between the achievable bit rate and the additive noise distribution. A paper has been published at the Information Theory Workshop Conference.
+**BSc in Mathematics and Information Engineering**, Chinese University of Hong Kong, 2022. ELITE Stream, First-Class Honors.
 
-* Summer 2020: Research Intern, [MLO](https://www.epfl.ch/labs/mlo/), EPFL 
+## Service
 
-Under the supervision of Prof. Martin Jaggi, Dr Mary-Anne Hartley, and Dr Sai Karimireddy, I participated in machine learning research endeavours to explore methods of personalized federated learning. This project leveraged a multi-task learning viewpoint of constructing a similarity matrix between clients which is then used to infer clients' relations for gradient sharing. 
-  
-<!-- Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3 -->
+I co-organized the ICML 2026 Workshop on Statistical Frameworks for Uncertainty in Agentic Systems. My reviewing includes NeurIPS, ICML, AISTATS and JMLR.
 
-Publications
-======
-  <ul>{% for post in site.publications %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-<!-- Talks
-======
-  <ul>{% for post in site.talks %}
-    {% include archive-single-talk-cv.html %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams -->
+[Research publications](/publications/)

@@ -1,16 +1,24 @@
 ---
 permalink: /
 title: "About me"
-excerpt: "About me"
+excerpt: "Statistical testing and reinforcement learning for language-model agents."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
+  - /markdown/
+  - /md/
+  - /markdown.html
 ---
-I am a PhD-track student in Data and AI at Institut Polytechnique de Paris. I am fortunate to be advised by [Aymeric Dieuleveut](http://www.cmap.polytechnique.fr/~aymeric.dieuleveut/) and [Michael I. Jordan](http://www.cs.berkeley.edu/~jordan) on questions at the intersection of optimization, statistics, and machine learning.
 
-My research studies algorithmic principles for large-scale federated learning, with a focus on communication-efficient optimization and uncertainty quantification. I am particularly interested in randomized compression schemes, conformal prediction, and statistically principled calibration methods that remain tractable in distributed environments.
+I’m a PhD candidate in applied mathematics at École Polytechnique and Inria Paris, advised by [Aymeric Dieuleveut](https://www.cmap.polytechnique.fr/~aymeric.dieuleveut/) and [Michael I. Jordan](https://www.cs.berkeley.edu/~jordan/). I hold a [Google PhD Fellowship](https://research.google/programs-and-events/phd-fellowship/recipients/).
 
-Before joining IP Paris, I completed a B.S. in Mathematics and Information Engineering at the Chinese University of Hong Kong and spent time at EPFL, CMAP, and CUHK working on projects in personalized federated learning and differential privacy.
+Traditionally, I work on statistics. I’m interested in how much we can learn from the same data when we use them both to decide what to test and to carry out the test. For a taste of this work, see [conformal prediction](https://proceedings.neurips.cc/paper_files/paper/2025/hash/ff9386992bb2b9cee1dddf0bd5f328de-Abstract-Conference.html) and [calibration](https://proceedings.mlr.press/v300/hegazy26a.html).
 
-If you would like to get in touch, feel free to reach me by email at the address listed in the sidebar.
+Around March 2026, I started to think that the most effective way for me to contribute to statistics was to work on LLMs. From March to December, I was on academic leave. During that time, I joined a couple of labs to work on cooperation in multi-agent systems and on post-training LLMs for better behavior in such systems. Back to academia, I continue to work on post-training. 
+
+Meanwhile, this new era of agents doing science also raises statistical questions of its own. This is a direction that I am actively working on. For example, in autonomous labs, when agents keeps proposing hypotheses and checking them against an imperfect verifier, when is there enough evidence to stop? We tried to answer this in our preprint, [*Valid Stopping in Adaptive Generator-Verifier Loops*](https://arxiv.org/abs/2610.06432).
+
+In 2026 I co-organized the [ICML workshop on uncertainty in agentic systems](https://agentic-uncertainty-icml2026.github.io/).
+
+[Publications](/publications/) · [Download CV (PDF)](/files/Mahmoud_Hegazy_CV.pdf)
