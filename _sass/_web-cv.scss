@@ -1,0 +1,82 @@
+.web-cv {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 49rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+  color: #242a30;
+  font: normal 1rem/1.48 Georgia, "Times New Roman", serif;
+
+  a {
+    color: #24587b;
+    text-decoration: underline;
+    text-underline-offset: .15em;
+  }
+
+  .web-cv__header {
+    text-align: center;
+
+    h1 {
+      margin: 0;
+      font: normal clamp(2rem, 5vw, 2.8rem)/1.15 Georgia, "Times New Roman", serif;
+    }
+
+    p { margin: .4rem 0; }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .35rem 1.15rem;
+      font: normal .9rem/1.5 $sans-serif;
+    }
+  }
+
+  section { margin: 1.65rem 0 0; }
+
+  h2 {
+    margin: 0 0 .7rem;
+    padding-bottom: .15rem;
+    border-bottom: 1px solid #67717a;
+    font: small-caps normal 1.45rem/1.25 Georgia, "Times New Roman", serif;
+  }
+
+  h3 {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: .75rem;
+    margin: 1.05rem 0 .15rem;
+    font: bold 1.04rem/1.3 Georgia, "Times New Roman", serif;
+  }
+
+  h2 + h3 { margin-top: 0; }
+
+  h3 span, dt {
+    color: #4a535b;
+    font: normal .88rem/1.5 $sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+
+  h3 span { white-space: nowrap; }
+
+  p { margin: 0; }
+
+  dl {
+    display: grid;
+    grid-template-columns: 6.7rem minmax(0, 1fr);
+    gap: .7rem .75rem;
+    margin: 0;
+  }
+
+  dt, dd { margin: 0; }
+  dt { padding-top: .12rem; }
+
+  @media (max-width: 640px) {
+    padding: 1.5rem 1rem 2rem;
+    h3 { display: block; }
+    h3 span { display: block; margin: .1rem 0; }
+    dl { display: block; }
+    dd + dt { margin-top: .75rem; }
+  }
+}
